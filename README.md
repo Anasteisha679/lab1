@@ -11,7 +11,8 @@
 5. Використано `@patch` із модуля `unittest.mock` для підміни введення користувача (`input`).
 
 ### Результат виконання тестів:
-![Результат тестів](./pictures/test_result.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7e8f21ce-ba7b-4496-b4fa-cdac48e7e78b" />
+
 
 Запуск тестів здійснено за допомогою встроенного інструменту VS Code / запуску файлу `test_app.py`.
 
